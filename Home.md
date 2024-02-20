@@ -21,7 +21,9 @@ See code at https://github.com/zippiehq/test-lambada-python
 
 ``cartesi-build``
 
-this gives a Chain CID and if it errored on initialization or not
+this gives a Chain CID in the resulting JSON line, in "state_cid" field, if it errored on initialization it'll show an error
+
+# Subscribing, submitting and reading
 
 ``curl http://127.0.0.1:3033/subscribe/<chain CID>``
 
