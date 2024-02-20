@@ -7,6 +7,8 @@ Works on AMD64 and ARM64 (Mac M1)
 
 # Python example
 
+See code at https://github.com/zippiehq/test-lambada-python
+
 ``git clone https://github.com/zippiehq/test-lambada-python``
 
 ``cd test-lambada-python``
