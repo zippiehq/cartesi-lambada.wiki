@@ -1,5 +1,6 @@
 # Devkit
 
+Requirements: Docker installed
 
 Works on AMD64 and ARM64 (Mac M1)
 
