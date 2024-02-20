@@ -1,2 +1,30 @@
-= Devkit =
+# Devkit
 
+
+Works on AMD64 and ARM64 (Mac M1)
+
+``docker run -p 8081:8081 --privileged zippiehq/cartesi-lambada-devkit:1.1``
+
+# Python example
+
+``git clone https://github.com/zippiehq/test-lambada-python``
+``cd test-lambada-python``
+``cartesi-build``
+
+this gives a Chain CID and if it errored on initialization or not
+
+``curl http://127.0.0.1:3033/subscribe/<chain CID>``
+
+the node now follows your chain
+
+send transaction with:
+
+``curl -X POST -d 'transaction data' -H "Content-type: application/octet-stream" http://127.0.0.1:3033/submit/<chain CID>``
+
+read latest state with:
+
+``curl http://127.0.0.1:3033/latest/<chain CID>``
+
+# Building devkit container locally and improving it
+
+See README.md
