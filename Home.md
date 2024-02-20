@@ -49,7 +49,7 @@ read latest state with:
 
 ``curl http://127.0.0.1:3033/latest/<chain CID>``
 
-Access IPFS gateway on http://127.0.0.1:8080/ipfs/<chain or state CID>
+Access IPFS gateway on ``http://127.0.0.1:8080/ipfs/<chain or state CID>``
 
 # Building devkit container locally and improving it
 
