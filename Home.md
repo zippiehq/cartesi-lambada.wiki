@@ -23,7 +23,19 @@ See code at https://github.com/zippiehq/test-lambada-python
 
 this gives a Chain CID in the resulting JSON line, in "state_cid" field, if it errored on initialization it'll show an error
 
-# Subscribing, submitting and reading
+# Javascript example
+
+See code at https://github.com/zippiehq/test-lambada-js
+
+``git clone https://github.com/zippiehq/test-lambada-js``
+
+``cd test-lambada-js``
+
+``cartesi-build``
+
+this gives a Chain CID in the resulting JSON line, in "state_cid" field, if it errored on initialization it'll show an error
+
+# Subscribing, submitting and reading to your new chain
 
 ``curl http://127.0.0.1:3033/subscribe/<chain CID>``
 
