@@ -8,7 +8,9 @@ Works on AMD64 and ARM64 (Mac M1)
 # Python example
 
 ``git clone https://github.com/zippiehq/test-lambada-python``
+
 ``cd test-lambada-python``
+
 ``cartesi-build``
 
 this gives a Chain CID and if it errored on initialization or not
