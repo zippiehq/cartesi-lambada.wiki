@@ -5,6 +5,8 @@ Works on AMD64 and ARM64 (Mac M1)
 
 ``docker run -p 8081:8081 --privileged zippiehq/cartesi-lambada-devkit:1.1``
 
+And follow instructions, either open up the VS code on http://localhost:8081 or use the docker command outputted
+
 # Python example
 
 See code at https://github.com/zippiehq/test-lambada-python
