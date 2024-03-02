@@ -7,7 +7,7 @@ Requirements: Docker installed
 
 Works on AMD64 and ARM64 (Mac M1)
 
-``docker run -p 127.0.0.1:8081:8081 -p 127.0.0.1:8080:8080 --privileged zippiehq/cartesi-lambada-devkit:1.1``
+``docker run -p 127.0.0.1:8081:8081 -p 127.0.0.1:8080:8080 -p 127.0.0.1:3033:3033 --privileged zippiehq/cartesi-lambada-devkit:1.1``
 
 And follow instructions, either open up the in-browser development environment on http://localhost:8081 or use the docker command outputted
 
